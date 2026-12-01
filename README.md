@@ -1,163 +1,133 @@
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/8/8d/42_Logo.svg" height="80" alt="42 Firenze" />
-</p>
+<img src="assets/chat.svg" width="100%" alt="Hi! I'm Achraf Aamiri. I write payment software at Telepass, build AI assistants, and study at 42 Firenze. Ask me anything." />
 
-<h1 align="center">Hi, I'm Achraf Aamiri 👋</h1>
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Software%20Developer-111111?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/42%20Firenze-00BABC?style=for-the-badge&logoColor=white" />
-</p>
+💳 **Now** payments at Telepass &nbsp;·&nbsp; 🏦 **Before** 3 years of banking software &nbsp;·&nbsp; 🤖 **Builds** AI assistants &nbsp;·&nbsp; 🎓 **Teaches** AI to beginners &nbsp;·&nbsp; 🪐 **Studies** C at 42 Firenze
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Code-C%20%7C%20JavaScript%20%7C%20TypeScript-blue?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/AI-Claude%20Code%20%7C%20MCP%20%7C%20Agents-8A2BE2?style=for-the-badge" />
-</p>
+[🌐 achrafaamiri.dev](https://achrafaamiri.dev) &nbsp;·&nbsp; [💼 LinkedIn](https://www.linkedin.com/in/achraf-aamiri/) &nbsp;·&nbsp; [✉️ Email](mailto:achrafaamiri96@gmail.com) &nbsp;·&nbsp; 📍 Florence
 
-<p align="center">
-  <a href="https://achrafaamiri.dev"><img src="https://img.shields.io/badge/🌐_Portfolio-111111?style=for-the-badge" /></a>
-  <a href="https://linkedin.com/in/achraf-aamiri"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:achrafaamiri96@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
+</div>
 
----
+<img src="assets/tollgate.svg" width="100%" alt="A car drives through a toll gate: the device sends a signal, the payment happens by itself and the barrier opens" />
 
-## 💡 About Me
+<details>
+<summary><b>📖 &nbsp;Open everything: my story, my work, your questions</b></summary>
+<br/>
 
-I'm a software developer studying at **42 Firenze**, driven by one thing: understanding how things really work under the hood.
+<details>
+<summary><b>How did you get here?</b></summary>
+<br/>
 
-Before 42, I spent 3 years working in a professional dev team on **Raven ECMS** — an enterprise banking platform used by international financial institutions. That experience showed me how real software is built: Agile workflows, working alongside business analysts, and shipping in production environments.
+<img src="assets/journey.svg" width="100%" alt="2018 mechanics, 2021 first code, 2022 banking software, 2024 a long break, 2025 42 Firenze, today Telepass and AI" />
 
-But I realized I wanted deeper foundations. So I joined **42 Firenze** — no teachers, no lectures, just you, the problem, and your peers. It's the hardest and most honest way to learn programming.
+Mechanics diploma, a web course, almost three years of banking software at TAS Group, then a camper van down to Amalfi and a trip to Mexico. I came back wanting to understand computers for real, got into 42, and now I work on Telepass for Materia (Base Digitale, Sesa Group).
 
-Alongside systems programming, I've been going deep on **AI-assisted development** — not using AI as a shortcut, but learning to orchestrate it properly: writing specs, building pipelines, and always knowing what the code is actually doing.
+</details>
 
----
+<details>
+<summary><b>What makes you different?</b></summary>
+<br/>
 
-## 🤖 AI Engineering — Claude Code & Agents
+<img src="assets/venn.svg" width="100%" alt="Three overlapping circles: banking and payments, hands-on AI, teaching. I'm in the middle." />
 
-This is where I've invested seriously over the past year. I don't use AI to generate code I don't understand — I use it as a force multiplier when I already know what I want to build.
+</details>
 
-### **What I've Built**
-- **Multi-agent pipelines** with Claude Code: parallel/sequential subagents with specialized roles (Explore, Plan, Execute)
-- **Custom Skills** with context-based auto-invocation — pattern matching, progressive disclosure
-- **MCP Server integrations**: Playwright, PostgreSQL, GitHub, Notion — full end-to-end automation
-- **Slash Commands** for repeatable git-integrated workflows
-- **BridgeEye** — a Telegram bot that fetches live crypto market data and uses Claude to reason through technical analysis for users
-- **Morpheus** — an AI voice agent integrated into my portfolio site (ElevenLabs + custom prompt engineering), designed to qualify visitors conversationally
+<details>
+<summary><b>What have you built?</b></summary>
+<br/>
 
-### **How I Work With AI**
-- Write `CLAUDE.md` files to define project conventions, agent routing, and context rules
-- Orchestrate with Opus, execute with Sonnet — cost-aware model selection
-- Use Hooks for event-driven automation
-- Manage context windows intentionally — no sloppy prompting
+| | Project | What it does |
+|:---:|---|---|
+| 📈 | **BridgeAI** | Reads live crypto prices and the world economy, explains it in plain words |
+| 📬 | **OutreachAI** | Finds local businesses, checks their site, drafts a personal email |
+| 🎯 | **AdsRadar** | Spots businesses paying for ads while their website loses customers |
+| 🏥 | **DataReach** | A booking assistant for clinics |
+| ☀️ | [**pv-performance-ratio**](https://github.com/Achrafaamiri/pv-performance-ratio) | How well is a solar plant really performing? |
 
-<p>
-  <img src="https://img.shields.io/badge/Claude%20Code-111111?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/MCP%20Servers-111111?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-111111?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Multi--Agent%20Pipelines-111111?style=for-the-badge&logoColor=white" />
-</p>
+</details>
 
----
+<details>
+<summary><b>What is 42, and how far along are you?</b></summary>
+<br/>
 
-## 🌐 Web Development & Freelance
+**42** is a tuition-free coding school born in Paris in 2013. No teachers, no lectures: you get a project, figure it out, and **other students grade your work**. You get in by surviving the *Piscine*, a one-month selection.
 
-I build clean, well-crafted websites for clients — with a focus on design quality, performance, and custom code over templates.
+- 🌍 **A global network:** 50+ campuses in 30+ countries, same curriculum everywhere
+- 🏆 **3rd most innovative educational institution in the world** in the [WURI 2025 ranking](https://www.42network.org/blog/breaking-news-42-ranks-3rd-worldwide-for-innovation/), ahead of MIT and Stanford
+- 🎓 **Real credentials:** the 42 certificate (levels 9 to 21) and, across the network, state-registered French RNCP titles at **bachelor's** (level 6) and **master's** (level 7) equivalence
+- 🧭 **The path:** Common Core → advanced specialisations → final *Mastery*
+- 📍 **42 Firenze** is promoted by Fondazione CR Firenze with Luiss University
 
-### **Freelance Projects**
+**My progress so far**, on the real 42 map:
 
-| Project | Description | Stack |
-|--------|-------------|-------|
-| [achrafaamiri.dev](https://achrafaamiri.dev) | Personal portfolio with AI voice agent | HTML, CSS, JS, ElevenLabs |
-| Residenze Toscane | Real estate demo — listings, filters, Florentine design | WordPress, Custom Theme |
-| Wedding Photographer | Split-hero portfolio with editorial layout | HTML, CSS, JS |
-| Web Agency "DEPTH" | Full agency landing page with water ripple effect | HTML, CSS, JS |
+<img src="assets/42-holygraph.png" width="100%" alt="My 42 Firenze holy graph: Libft, ft_printf, get_next_line, push_swap and Born2beroot validated; Python modules and A-Maze-ing in progress; Exam Rank 02 next" />
 
-### **What I Can Do**
-- Build responsive layouts with **HTML5 + CSS3** — no framework shortcuts
-- Design interfaces in **Figma** before writing a single line
-- Write clean CSS using Grid and Flexbox from scratch
-- Deploy on **Vercel** and **Railway**
-- Integrate **AI agents and voice interfaces** into web products
+</details>
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-111111?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-111111?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=00BABC" />
-  <img src="https://img.shields.io/badge/TypeScript-111111?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-111111?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=white" />
-</p>
+<details>
+<summary><b>Can you help my small business?</b></summary>
+<br/>
 
----
+Yes: websites and simple AI automations, explained without jargon.
 
-## 💻 Low-Level & Systems Programming
+**Live right now:** 🌐 [achrafaamiri.dev](https://achrafaamiri.dev), my own site &nbsp;·&nbsp; 🚚 [enichom.it](https://www.enichom.it), website and printed brochure for a removals company
 
-42 Firenze is where I'm building my strongest foundations — the kind of programming most developers never touch.
+**Some of the sites I designed** (click to see them in my portfolio):
 
-### **Current Focus**
-- C programming and memory management
-- Pointers, data structures, and dynamic allocation
-- Algorithms and sorting complexity
-- Unix/Linux processes and file descriptors
-- Clean, modular code reviewed by peers — no bad code survives
+<table>
+<tr>
+<td align="center" width="33%" valign="top"><a href="https://achrafaamiri.dev/lavori.html"><img src="https://achrafaamiri.dev/images/punter-e-houde.webp" width="100%" alt="Pointer &amp; Hound, e-commerce for pet products" /></a><br/><b>Pointer &amp; Hound</b><br/><sub>E-commerce for pet products</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://achrafaamiri.dev/lavori.html"><img src="https://achrafaamiri.dev/images/immobiliare.webp" width="100%" alt="Residenze Toscane, real estate agency in Florence" /></a><br/><b>Residenze Toscane</b><br/><sub>Real estate agency in Florence</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://achrafaamiri.dev/lavori.html"><img src="https://achrafaamiri.dev/images/studio.webp" width="100%" alt="Studio Maniardi, labour consultancy" /></a><br/><b>Studio Maniardi</b><br/><sub>Labour consultancy</sub></td>
+</tr>
+<tr>
+<td align="center" width="33%" valign="top"><a href="https://achrafaamiri.dev/lavori.html"><img src="https://achrafaamiri.dev/images/manca-widding.webp" width="100%" alt="Manca Wedding, wedding planner" /></a><br/><b>Manca Wedding</b><br/><sub>Wedding planner</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://achrafaamiri.dev/lavori.html"><img src="https://achrafaamiri.dev/images/stefawidding.webp" width="100%" alt="Stephanie Blanche, luxury wedding planner" /></a><br/><b>Stephanie Blanche</b><br/><sub>Luxury wedding planner</sub></td>
+<td align="center" width="33%" valign="top"><a href="https://achrafaamiri.dev/lavori.html"><img src="https://achrafaamiri.dev/images/tecnoidraulica.webp" width="100%" alt="Tecnoidraulica, plumbing systems company" /></a><br/><b>Tecnoidraulica</b><br/><sub>Plumbing systems company</sub></td>
+</tr>
+</table>
 
-<p>
-  <img src="https://img.shields.io/badge/C-111111?style=for-the-badge&logo=c&logoColor=00BABC" />
-  <img src="https://img.shields.io/badge/Linux-111111?style=for-the-badge&logo=linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-111111?style=for-the-badge&logo=gnubash&logoColor=white" />
-</p>
+</details>
 
----
+<details>
+<summary><b>What's your stack?</b></summary>
+<br/>
 
-## 📱 Mobile Development — Learning Flutter
+<table>
+<tr>
+<td align="center" width="25%"><img src="https://skillicons.dev/icons?i=java" width="48" alt="Java" /><br/><sub><b>Java</b></sub></td>
+<td align="center" width="25%"><img src="https://skillicons.dev/icons?i=spring" width="48" alt="Spring Boot" /><br/><sub><b>Spring Boot</b></sub></td>
+<td align="center" width="25%"><img src="https://skillicons.dev/icons?i=python" width="48" alt="Python" /><br/><sub><b>Python</b></sub></td>
+<td align="center" width="25%"><img src="https://skillicons.dev/icons?i=fastapi" width="48" alt="FastAPI" /><br/><sub><b>FastAPI</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><img src="https://skillicons.dev/icons?i=c" width="48" alt="C" /><br/><sub><b>C</b></sub></td>
+<td align="center" width="25%"><img src="https://skillicons.dev/icons?i=ts" width="48" alt="TypeScript" /><br/><sub><b>TypeScript</b></sub></td>
+<td align="center" width="25%"><img src="https://skillicons.dev/icons?i=angular" width="48" alt="Angular" /><br/><sub><b>Angular</b></sub></td>
+<td align="center" width="25%"><img src="https://skillicons.dev/icons?i=react" width="48" alt="React" /><br/><sub><b>React</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><img src="https://skillicons.dev/icons?i=astro" width="48" alt="Astro" /><br/><sub><b>Astro</b></sub></td>
+<td align="center" width="25%"><img src="https://skillicons.dev/icons?i=tailwind" width="48" alt="Tailwind CSS" /><br/><sub><b>Tailwind</b></sub></td>
+<td align="center" width="25%"><img src="https://skillicons.dev/icons?i=postgres" width="48" alt="PostgreSQL" /><br/><sub><b>PostgreSQL</b></sub></td>
+<td align="center" width="25%"><img src="https://skillicons.dev/icons?i=supabase" width="48" alt="Supabase" /><br/><sub><b>Supabase</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><img src="https://skillicons.dev/icons?i=gcp" width="48" alt="Google Cloud" /><br/><sub><b>Google Cloud</b></sub></td>
+<td align="center" width="25%"><img src="https://skillicons.dev/icons?i=vercel" width="48" alt="Vercel" /><br/><sub><b>Vercel</b></sub></td>
+<td align="center" width="25%"><img src="https://skillicons.dev/icons?i=git" width="48" alt="Git" /><br/><sub><b>Git</b></sub></td>
+<td align="center" width="25%"><img src="https://skillicons.dev/icons?i=linux" width="48" alt="Linux" /><br/><sub><b>Linux</b></sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><img src="https://cdn.simpleicons.org/claude/D97757" width="40" alt="Claude API" /><br/><sub><b>Claude API</b></sub></td>
+<td align="center" width="25%"><img src="https://cdn.simpleicons.org/modelcontextprotocol/8B949E" width="40" alt="MCP servers" /><br/><sub><b>MCP servers</b></sub></td>
+</tr>
+</table>
 
-I'm following an intensive Flutter course (~15h/week), exploring cross-platform mobile development.
+Plus Claude Code · multi-agent pipelines · Gemini · BigQuery · Keycloak
 
-### **What I'm Learning**
-- Dart language and OOP principles
-- Flutter widget system and layouts
-- State management with Riverpod
-- Firebase: Authentication, Firestore, Storage
-- REST API integration
+</details>
 
-<p>
-  <img src="https://img.shields.io/badge/Flutter-111111?style=for-the-badge&logo=flutter&logoColor=00BABC" />
-  <img src="https://img.shields.io/badge/Dart-111111?style=for-the-badge&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-111111?style=for-the-badge&logo=firebase&logoColor=white" />
-</p>
+</details>
 
----
-
-## 📚 42 Firenze — Projects
-
-| Project | Description | Status |
-|--------|-------------|--------|
-| [42libft](https://github.com/Achrafaamiri/42libft) | Custom C standard library from scratch | ✅ Done |
-| [ft_printf](https://github.com/Achrafaamiri/ft_printf) | Custom printf implementation | ✅ Done |
-| [Get Next Line](https://github.com/Achrafaamiri/get_next_line) | File I/O line reader in C | ✅ Done |
-| Born2beRoot | Linux server setup & administration | ✅ Done |
-| Push Swap | Stack-based sorting algorithm | 🔄 In progress |
-
----
-
-## 📈 What I'm Working On
-
-- Completing **Push Swap** at 42 Firenze
-- Building a **real estate website for Florence** with custom design
-- Learning **Flutter** and building my first mobile app
-- Deepening **AI agent architecture** — better pipelines, better specs
-
----
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Achrafaamiri&show_icons=true&theme=dark&hide_border=true&title_color=00BABC&icon_color=00BABC" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Achrafaamiri&layout=compact&theme=dark&hide_border=true&title_color=00BABC" height="150"/>
-</p>
-
----
-
-<p align="center">
-  <b>"The best way to understand something is to build it from scratch."</b> 🚀
-</p>
+<a href="mailto:achrafaamiri96@gmail.com"><img src="assets/footer.svg" width="100%" alt="Still have a question? Write me, I'd love to hear from you." /></a>

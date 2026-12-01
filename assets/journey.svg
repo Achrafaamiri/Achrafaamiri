@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="My journey from 2018 to today">
+  <defs>
+    <linearGradient id="road" x1="0" x2="1">
+      <stop offset="0" stop-color="#9AA5B1"/>
+      <stop offset=".55" stop-color="#5CC6CF"/>
+      <stop offset="1" stop-color="#4FD1C5"/>
+    </linearGradient>
+    <style>
+      .t{font-family:'Segoe UI',Helvetica,Arial,sans-serif}
+      .yr{font-size:19px;font-weight:700;fill:#5CC6CF;letter-spacing:1px}
+      .h{font-size:22px;font-weight:700;fill:#FFFFFF}
+      .c{font-size:16.5px;fill:#AEBBC8}
+      .draw{stroke-dasharray:1400;stroke-dashoffset:1400;animation:d 2.4s ease-out forwards}
+      .pulse{animation:p 1.8s ease-out infinite;transform-origin:1090px 150px}
+      @keyframes d{to{stroke-dashoffset:0}}
+      @keyframes p{0%{transform:scale(1);opacity:.7}100%{transform:scale(2.4);opacity:0}}
+    </style>
+  </defs>
+  <rect width="1200" height="300" rx="18" fill="#0B1424"/>
+  <path class="draw" d="M70 150 C 160 110, 220 190, 306 150 S 420 110, 502 150 S 620 190, 698 150 S 810 110, 894 150 S 1010 190, 1090 150"
+        fill="none" stroke="url(#road)" stroke-width="5" stroke-linecap="round"/>
+
+  <g class="t" text-anchor="middle">
+    <!-- 1 -->
+    <text class="yr" x="110" y="98">2018</text>
+    <circle cx="110" cy="139" r="11" fill="#0B1424" stroke="#9AA5B1" stroke-width="4"/>
+    <text class="h" x="110" y="202">Mechanics</text>
+    <text class="c" x="110" y="228">Technical diploma:</text>
+    <text class="c" x="110" y="250">how machines work</text>
+    <!-- 2 -->
+    <text class="yr" x="306" y="98">2021</text>
+    <circle cx="306" cy="150" r="11" fill="#0B1424" stroke="#A8B7C2" stroke-width="4"/>
+    <text class="h" x="306" y="202">First code</text>
+    <text class="c" x="306" y="228">Full-stack web course,</text>
+    <text class="c" x="306" y="250">first websites</text>
+    <!-- 3 -->
+    <text class="yr" x="502" y="98">2022</text>
+    <circle cx="502" cy="150" r="11" fill="#0B1424" stroke="#7CC3CC" stroke-width="4"/>
+    <text class="h" x="502" y="202">Banking software</text>
+    <text class="c" x="502" y="228">TAS Group: tools banks</text>
+    <text class="c" x="502" y="250">use to move money</text>
+    <!-- 4 -->
+    <text class="yr" x="698" y="98">2024</text>
+    <circle cx="698" cy="150" r="11" fill="#0B1424" stroke="#E07A5F" stroke-width="4"/>
+    <text class="h" x="698" y="202">The big pause</text>
+    <text class="c" x="698" y="228">Camper van to Amalfi,</text>
+    <text class="c" x="698" y="250">then Mexico</text>
+    <!-- 5 -->
+    <text class="yr" x="894" y="98">2025</text>
+    <circle cx="894" cy="150" r="11" fill="#0B1424" stroke="#5CC6CF" stroke-width="4"/>
+    <text class="h" x="894" y="202">42 Firenze</text>
+    <text class="c" x="894" y="228">A school with no teachers.</text>
+    <text class="c" x="894" y="250">Got in.</text>
+    <!-- 6 -->
+    <text class="yr" x="1090" y="98">TODAY</text>
+    <circle class="pulse" cx="1090" cy="150" r="13" fill="#4FD1C5"/>
+    <circle cx="1090" cy="150" r="13" fill="#4FD1C5"/>
+    <text class="h" x="1090" y="202">Telepass + AI</text>
+    <text class="c" x="1090" y="228">Payments engineer</text>
+    <text class="c" x="1090" y="250">and AI tutor</text>
+  </g>
+</svg>

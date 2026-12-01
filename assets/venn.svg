@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1000" height="500" role="img" aria-label="Three skills that overlap in me: banking and payments, hands-on AI, and teaching">
+  <defs>
+    <radialGradient id="bg" cx=".5" cy=".5" r=".7">
+      <stop offset="0" stop-color="#10283A"/>
+      <stop offset="1" stop-color="#0A1020"/>
+    </radialGradient>
+    <style>
+      .t{font-family:'Segoe UI',Helvetica,Arial,sans-serif;text-anchor:middle}
+      .h{font-size:27px;font-weight:800}
+      .s{font-size:17.5px;fill:#C9D4DF}
+      .c{opacity:0;transform-box:fill-box;transform-origin:center;animation:in .9s cubic-bezier(.2,1.3,.4,1) forwards, breathe 5s ease-in-out infinite}
+      .c1{animation-delay:.1s,1.2s}.c2{animation-delay:.5s,1.8s}.c3{animation-delay:.9s,2.4s}
+      .lbl{opacity:0;animation:fade .6s ease-out forwards}
+      .l1{animation-delay:.5s}.l2{animation-delay:.9s}.l3{animation-delay:1.3s}.l4{animation-delay:1.9s}
+      .ping{transform-box:fill-box;transform-origin:center;animation:ping 2s ease-out 2s infinite;opacity:0}
+      @keyframes in{from{opacity:0;transform:scale(.6)}to{opacity:1;transform:scale(1)}}
+      @keyframes breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
+      @keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+      @keyframes ping{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(2.6)}}
+    </style>
+  </defs>
+  <rect width="1000" height="500" rx="18" fill="url(#bg)"/>
+
+  <circle class="c c1" cx="400" cy="200" r="150" fill="#4FB3BF" fill-opacity=".22" stroke="#4FB3BF" stroke-width="2"/>
+  <circle class="c c2" cx="600" cy="200" r="150" fill="#E07A5F" fill-opacity=".22" stroke="#E07A5F" stroke-width="2"/>
+  <circle class="c c3" cx="500" cy="330" r="150" fill="#9B8CFF" fill-opacity=".22" stroke="#9B8CFF" stroke-width="2"/>
+
+  <g class="t">
+    <g class="lbl l1">
+      <text class="h" x="335" y="150" fill="#7FD6DD">Banking &amp; payments</text>
+      <text class="s" x="335" y="180">3 years where a bug</text>
+      <text class="s" x="335" y="203">is somebody's money</text>
+    </g>
+    <g class="lbl l2">
+      <text class="h" x="665" y="150" fill="#F0A08C">Hands-on AI</text>
+      <text class="s" x="665" y="180">I build with it,</text>
+      <text class="s" x="665" y="203">not just use it</text>
+    </g>
+    <g class="lbl l3">
+      <text class="h" x="500" y="405" fill="#C4B9FF">Teaching</text>
+      <text class="s" x="500" y="433">I explain AI to beginners</text>
+      <text class="s" x="500" y="456">every week</text>
+    </g>
+    <g class="lbl l4">
+      <circle class="ping" cx="500" cy="245" r="26" fill="none" stroke="#fff" stroke-width="2"/>
+      <circle cx="500" cy="245" r="26" fill="#FFFFFF"/>
+      <text x="500" y="252" font-size="17" font-weight="800" fill="#0A1020">me</text>
+    </g>
+  </g>
+</svg>
