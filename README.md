@@ -2,11 +2,9 @@
 
 <div align="center">
 
-| 💳 Now | 🏦 Before | 🤖 Builds | 🎓 Teaches | 🪐 Studies |
-|:---:|:---:|:---:|:---:|:---:|
-| Payments at **Telepass** | 3 yrs banking at **TAS Group** | AI assistants | AI to beginners | C at **42 Firenze** |
+<img src="assets/summary.svg" width="780" alt="Now: payments at Telepass. Before: 3 years of banking at TAS Group. Builds: AI assistants. Teaches: AI to beginners. Studies: C at 42 Firenze." />
 
-[🌐 achrafaamiri.dev](https://achrafaamiri.dev) &nbsp;·&nbsp; [💼 LinkedIn](https://www.linkedin.com/in/achraf-aamiri/) &nbsp;·&nbsp; [✉️ Email](mailto:achrafaamiri96@gmail.com) &nbsp;·&nbsp; 📍 Florence
+<a href="https://achrafaamiri.dev"><img src="https://img.shields.io/badge/Portfolio-achrafaamiri.dev-4FB3BF?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0A1020" height="26" alt="Portfolio: achrafaamiri.dev" /></a> <a href="https://www.linkedin.com/in/achraf-aamiri/"><img src="https://img.shields.io/badge/LinkedIn-Let%27s%20connect-0A66C2?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTAgMS4xNDZDMCAuNTEzLjUyNiAwIDEuMTc1IDBoMTMuNjVDMTUuNDc0IDAgMTYgLjUxMyAxNiAxLjE0NnYxMy43MDhjMCAuNjMzLS41MjYgMS4xNDYtMS4xNzUgMS4xNDZIMS4xNzVDLjUyNiAxNiAwIDE1LjQ4NyAwIDE0Ljg1NHptNC45NDMgMTIuMjQ4VjYuMTY5SDIuNTQydjcuMjI1em0tMS4yLTguMjEyYy44MzcgMCAxLjM1OC0uNTU0IDEuMzU4LTEuMjQ4LS4wMTUtLjcwOS0uNTItMS4yNDgtMS4zNDItMS4yNDhTMi40IDMuMjI2IDIuNCAzLjkzNGMwIC42OTQuNTIxIDEuMjQ4IDEuMzI3IDEuMjQ4em00LjkwOCA4LjIxMlY5LjM1OWMwLS4yMTYuMDE2LS40MzIuMDgtLjU4Ni4xNzMtLjQzMS41NjgtLjg3OCAxLjIzMi0uODc4Ljg2OSAwIDEuMjE2LjY2MiAxLjIxNiAxLjYzNHYzLjg2NWgyLjQwMVY5LjI1YzAtMi4yMi0xLjE4NC0zLjI1Mi0yLjc2NC0zLjI1Mi0xLjI3NCAwLTEuODQ1LjctMi4xNjUgMS4xOTN2LjAyNWgtLjAxNmwuMDE2LS4wMjVWNi4xNjloLTIuNGMuMDMuNjc4IDAgNy4yMjUgMCA3LjIyNXoiLz48L3N2Zz4%3D&labelColor=0A1020" height="26" alt="LinkedIn: let's connect" /></a> <a href="mailto:achrafaamiri96@gmail.com"><img src="https://img.shields.io/badge/Email-Write%20me-E07A5F?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0A1020" height="26" alt="Email: write me" /></a> <img src="https://img.shields.io/badge/-Florence%2C%20Italy-11324A?style=for-the-badge&logo=googlemaps&logoColor=white" height="26" alt="Based in Florence, Italy" />
 
 </div>
 

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 170" width="1000" height="170" role="img" aria-label="Now: payments at Telepass. Before: 3 years of banking at TAS Group. Builds: AI assistants. Teaches: AI to beginners. Studies: C at 42 Firenze.">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#13283C"/>
+      <stop offset="1" stop-color="#0C1626"/>
+    </linearGradient>
+    <style>
+      .t{font-family:'Segoe UI',Helvetica,Arial,sans-serif;text-anchor:middle}
+      .lbl{font-size:14px;font-weight:800;letter-spacing:2.5px}
+      .v1{font-size:17px;fill:#C9D4DF}
+      .v2{font-size:19px;font-weight:800;fill:#FFFFFF}
+      .ic{font-size:30px}
+      .tile{opacity:0;animation:pop .6s cubic-bezier(.2,1.4,.4,1) forwards, float 5s ease-in-out infinite}
+      .a1{animation-delay:.1s,.8s}.a2{animation-delay:.3s,1.6s}.a3{animation-delay:.5s,2.4s}.a4{animation-delay:.7s,3.2s}.a5{animation-delay:.9s,4s}
+      @keyframes pop{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+      @keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+    </style>
+  </defs>
+
+  <g class="t">
+    <!-- 1 NOW -->
+    <g class="tile a1">
+      <rect x="4" y="10" width="186" height="150" rx="16" fill="url(#tile)" stroke="#4FB3BF" stroke-opacity=".55" stroke-width="1.5"/>
+      <rect x="28" y="9" width="138" height="4" rx="2" fill="#4FB3BF"/>
+      <text class="ic" x="97" y="56">💳</text>
+      <text class="lbl" x="97" y="84" fill="#7FD6DD">NOW</text>
+      <text class="v1" x="97" y="114">Payments at</text>
+      <text class="v2" x="97" y="139">Telepass</text>
+    </g>
+    <!-- 2 BEFORE -->
+    <g class="tile a2">
+      <rect x="206" y="10" width="186" height="150" rx="16" fill="url(#tile)" stroke="#9AA9B8" stroke-opacity=".45" stroke-width="1.5"/>
+      <rect x="230" y="9" width="138" height="4" rx="2" fill="#9AA9B8"/>
+      <text class="ic" x="299" y="56">🏦</text>
+      <text class="lbl" x="299" y="84" fill="#C9D4DF">BEFORE</text>
+      <text class="v1" x="299" y="114">3 yrs banking at</text>
+      <text class="v2" x="299" y="139">TAS Group</text>
+    </g>
+    <!-- 3 BUILDS -->
+    <g class="tile a3">
+      <rect x="408" y="10" width="186" height="150" rx="16" fill="url(#tile)" stroke="#E07A5F" stroke-opacity=".55" stroke-width="1.5"/>
+      <rect x="432" y="9" width="138" height="4" rx="2" fill="#E07A5F"/>
+      <text class="ic" x="501" y="56">🤖</text>
+      <text class="lbl" x="501" y="84" fill="#F0A08C">BUILDS</text>
+      <text class="v1" x="501" y="114">AI</text>
+      <text class="v2" x="501" y="139">assistants</text>
+    </g>
+    <!-- 4 TEACHES -->
+    <g class="tile a4">
+      <rect x="610" y="10" width="186" height="150" rx="16" fill="url(#tile)" stroke="#9B8CFF" stroke-opacity=".55" stroke-width="1.5"/>
+      <rect x="634" y="9" width="138" height="4" rx="2" fill="#9B8CFF"/>
+      <text class="ic" x="703" y="56">🎓</text>
+      <text class="lbl" x="703" y="84" fill="#C4B9FF">TEACHES</text>
+      <text class="v1" x="703" y="114">AI to</text>
+      <text class="v2" x="703" y="139">beginners</text>
+    </g>
+    <!-- 5 STUDIES -->
+    <g class="tile a5">
+      <rect x="812" y="10" width="184" height="150" rx="16" fill="url(#tile)" stroke="#FFFFFF" stroke-opacity=".35" stroke-width="1.5"/>
+      <rect x="836" y="9" width="136" height="4" rx="2" fill="#FFFFFF" fill-opacity=".8"/>
+      <text class="ic" x="904" y="56">🪐</text>
+      <text class="lbl" x="904" y="84" fill="#FFFFFF">STUDIES</text>
+      <text class="v1" x="904" y="114">C at</text>
+      <text class="v2" x="904" y="139">42 Firenze</text>
+    </g>
+  </g>
+</svg>
