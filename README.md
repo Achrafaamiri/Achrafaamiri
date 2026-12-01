@@ -2,7 +2,9 @@
 
 <div align="center">
 
-💳 **Now** payments at Telepass &nbsp;·&nbsp; 🏦 **Before** 3 years of banking software &nbsp;·&nbsp; 🤖 **Builds** AI assistants &nbsp;·&nbsp; 🎓 **Teaches** AI to beginners &nbsp;·&nbsp; 🪐 **Studies** C at 42 Firenze
+| 💳 Now | 🏦 Before | 🤖 Builds | 🎓 Teaches | 🪐 Studies |
+|:---:|:---:|:---:|:---:|:---:|
+| Payments at **Telepass** | 3 yrs banking at **TAS Group** | AI assistants | AI to beginners | C at **42 Firenze** |
 
 [🌐 achrafaamiri.dev](https://achrafaamiri.dev) &nbsp;·&nbsp; [💼 LinkedIn](https://www.linkedin.com/in/achraf-aamiri/) &nbsp;·&nbsp; [✉️ Email](mailto:achrafaamiri96@gmail.com) &nbsp;·&nbsp; 📍 Florence
 
